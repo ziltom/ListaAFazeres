@@ -1,0 +1,64 @@
+.container{
+    height: 100vh;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    background-color: gray;
+
+}
+
+
+.login{
+    display:flex;
+    flex-direction:column;
+    padding:50px;
+    background-color: black;
+    border-radius: 10px;
+
+}
+
+.input{
+    border-radius:20px;
+    padding:20px;
+    margin:10px;
+}
+
+.pergunta{
+    color:beige;
+    text-align: center;
+}
+
+.pergunta a{
+    text-decoration:none;
+    color:rgb(24, 136, 171);
+}
+
+.titulo{
+    color:aliceblue;
+    text-align: center;
+     text-transform: uppercase;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.input:focus{
+    outline:none;
+    border-color:red;
+    
+}
+
+.botao{
+    margin:15px;
+    background-color:white;
+    padding:15px;
+    width: 100px;
+    margin-left:60px;
+    transition: 0.8s;
+    cursor:pointer;
+    text-transform: uppercase;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 15px;
+}
+
+.botao:hover{
+    color:green;
+}

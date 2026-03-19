@@ -1,0 +1,113 @@
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #f4f6f8;
+  padding: 40px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.titulo {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.info {
+  font-size: 18px;
+  margin: 5px 0;
+}
+
+.linkBox {
+  display: flex;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.input {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 300px;
+}
+
+.formTarefa {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.inputTarefa {
+  padding: 8px;
+  width: 250px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.lista {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+  width: 400px;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.texto {
+  flex: 1;
+}
+
+.concluida {
+  flex: 1;
+  text-decoration: line-through;
+  color: #888;
+}
+
+.botoes {
+  display: flex;
+  gap: 8px;
+}
+
+.botaoBase {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.botaoAzul {
+  background-color: #2563eb;
+}
+
+.botaoAzul:hover {
+  background-color: #1d4ed8;
+}
+
+.botaoVerde {
+  background-color: #22c55e;
+}
+
+.botaoVerde:hover {
+  background-color: #16a34a;
+}
+
+.botaoVermelho {
+  background-color: #ef4444;
+}
+
+.botaoVermelho:hover {
+  background-color: #dc2626;
+}
+
+.botaoSair {
+  margin-top: 30px;
+}
