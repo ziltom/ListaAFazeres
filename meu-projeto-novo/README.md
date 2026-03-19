@@ -1,16 +1,33 @@
-# React + Vite
+#  Minha Lista de Tarefas Fullstack
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Um aplicativo completo de gerenciamento de tarefas com sistema de usuários, autenticação e sistema de pontos por indicação.
 
-Currently, two official plugins are available:
+##  Funcionalidades
+- **Autenticação**: Login e Cadastro com validação de senha.
+- **Gestão de Tarefas**: Criar, listar, concluir e excluir tarefas.
+- **Sistema de Indicação**: Ganhe pontos ao convidar amigos via link único.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+##  Tecnologias
+- **Frontend**: React.js (Vite), React Router Dom, CSS Modules.
+- **Backend**: Node.js, Express, MySQL (mysql2/promise).
 
-## React Compiler
+## 🗄️ Banco de Dados (SQL)
+```sql
+CREATE TABLE usuarios (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(100),
+    email VARCHAR(100) UNIQUE,
+    senha VARCHAR(255),
+    pontos INT DEFAULT 0,
+    link VARCHAR(255),
+    indicaId INT,
+    FOREIGN KEY (indicaId) REFERENCES usuarios(id)
+);
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+CREATE TABLE tarefas (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    texto VARCHAR(255),
+    concluida BOOLEAN DEFAULT FALSE,
+    usuario_id INT,
+    FOREIGN KEY (usuario_id) REFERENCES usuarios(id)
+);
